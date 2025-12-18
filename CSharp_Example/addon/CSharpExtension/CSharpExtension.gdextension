@@ -1,0 +1,12 @@
+[configuration]
+
+entry_symbol = "aot_init"
+compatibility_minimum = "4.2"
+
+[libraries]
+macos.debug = "res://addon/CSharpExtension/bin/Debug/CSharpExtensionExample.dylib"
+linux.debug = "res://addon/CSharpExtension/bin/Debug/CSharpExtensionExample.so"
+windows.debug = "res://addon/CSharpExtension/bin/Debug/CSharpExtensionExample.dll"
+macos.release = "res://addon/CSharpExtension/bin/Release/CSharpExtensionExample.dylib"
+linux.release = "res://addon/CSharpExtension/bin/Release/CSharpExtensionExample.so"
+windows.release = "res://addon/CSharpExtension/bin/Release/CSharpExtensionExample.dll"
